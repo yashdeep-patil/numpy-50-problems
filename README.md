@@ -1,8 +1,8 @@
-# NumPy 50 Problems for Data Science
+# NumPy 100 Problems for Data Science
 
 ## 📚 What's Inside?
 
-- 50 NumPy coding problems organized by difficulty
+- 100 NumPy coding problems organized by difficulty
 - Solutions
 -best practices
 
